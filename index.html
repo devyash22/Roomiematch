@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="RoomieMatch helps students compare lifestyle preferences and discover compatible roommates." />
+  <title>RoomieMatch — Find Your Kind of Roommate</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-mark">R</span> RoomieMatch</a>
+    <nav><a href="#how-it-works">How it works</a><a href="#questionnaire">Find a match</a></nav>
+    <a class="header-cta" href="#questionnaire">Get started <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> YOUR NEXT CHAPTER STARTS HERE</p>
+        <h1>Find a roommate<br />who <em>gets your vibe.</em></h1>
+        <p class="hero-text">A good roommate match is about more than sharing rent. Compare sleep schedules, study habits and everyday routines before you share a space.</p>
+        <a class="primary-btn" href="#questionnaire">Find my matches <span>→</span></a>
+        <div class="hero-note"><span class="avatars">● ● ●</span> Made for student life</div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a shared student living space">
+        <div class="sun"></div><div class="art-label label-one">good energy only ✦</div>
+        <div class="room-card">
+          <div class="window"><span></span><span></span><span></span><span></span></div>
+          <div class="plant">♧</div><div class="sofa"><div></div><div></div></div>
+          <div class="table"></div><div class="lamp"></div><div class="rug"></div>
+          <div class="art-caption">A space that feels like yours.</div>
+        </div>
+        <div class="floating-card"><span class="check">✓</span><div><b>Better compatibility</b><small>Built around your habits</small></div></div>
+      </div>
+    </section>
+
+    <section class="steps" id="how-it-works">
+      <div><span>01</span><b>Tell us your routine</b><small>Answer a few lifestyle questions.</small></div>
+      <div><span>02</span><b>Compare your matches</b><small>See compatibility scores and details.</small></div>
+      <div><span>03</span><b>Start a conversation</b><small>Use the comparison to discuss expectations.</small></div>
+    </section>
+
+    <section class="finder-section" id="questionnaire">
+      <div class="section-heading">
+        <p class="eyebrow">THE ROOMMATE MATCH QUIZ</p>
+        <h2>Let's find your <em>living rhythm.</em></h2>
+        <p>Choose the answers that best describe your usual routine. There are no right or wrong answers.</p>
+      </div>
+      <div class="form-layout">
+        <aside class="form-aside">
+          <div class="progress-card">
+            <div class="progress-top"><b>Your profile</b><span id="progress-label">0% complete</span></div>
+            <div class="progress-track"><div id="progress-fill"></div></div>
+            <p>Complete the questions to calculate your sample roommate matches.</p>
+          </div>
+          <div class="tip-card"><span>✦</span><b>Be honest, not ideal.</b><p>The most useful match is based on your real habits, not the answers you think sound best.</p></div>
+        </aside>
+        <form id="match-form" class="quiz-card">
+          <div class="field-group">
+            <label for="nickname">What should we call you?</label>
+            <input id="nickname" name="nickname" type="text" placeholder="Your nickname" maxlength="24" required />
+          </div>
+          <div class="question">
+            <div class="question-title"><span>01</span><div><h3>What's your usual sleep schedule?</h3><p>When do you usually go to bed?</p></div></div>
+            <div class="options">
+              <label><input type="radio" name="sleep" value="early" required /><span><b>Early bird</b><small>Before 10:30 PM</small></span></label>
+              <label><input type="radio" name="sleep" value="regular" /><span><b>Regular</b><small>10:30 PM – 12:30 AM</small></span></label>
+              <label><input type="radio" name="sleep" value="late" /><span><b>Night owl</b><small>After 12:30 AM</small></span></label>
+            </div>
+          </div>
+          <div class="question">
+            <div class="question-title"><span>02</span><div><h3>When do you study best?</h3><p>Think about your most productive hours.</p></div></div>
+            <div class="options">
+              <label><input type="radio" name="study" value="morning" required /><span><b>Morning</b><small>Fresh start to the day</small></span></label>
+              <label><input type="radio" name="study" value="afternoon" /><span><b>Afternoon</b><small>Midday focus time</small></span></label>
+              <label><input type="radio" name="study" value="night" /><span><b>Night</b><small>Quiet late hours</small></span></label>
+            </div>
+          </div>
+          <div class="question">
+            <div class="question-title"><span>03</span><div><h3>How tidy do you like your room?</h3><p>What's your everyday standard?</p></div></div>
+            <div class="options">
+              <label><input type="radio" name="clean" value="very" required /><span><b>Very tidy</b><small>Everything in its place</small></span></label>
+              <label><input type="radio" name="clean" value="moderate" /><span><b>Mostly tidy</b><small>Clean, with some clutter</small></span></label>
+              <label><input type="radio" name="clean" value="relaxed" /><span><b>Relaxed</b><small>Mess doesn't bother me much</small></span></label>
+            </div>
+          </div>
+          <div class="question">
+            <div class="question-title"><span>04</span><div><h3>How social are you at home?</h3><p>What feels comfortable after classes?</p></div></div>
+            <div class="options">
+              <label><input type="radio" name="social" value="quiet" required /><span><b>Quiet time</b><small>I enjoy my own space</small></span></label>
+              <label><input type="radio" name="social" value="balanced" /><span><b>A bit of both</b><small>Social, but need downtime</small></span></label>
+              <label><input type="radio" name="social" value="social" /><span><b>Very social</b><small>Friends and chats welcome</small></span></label>
+            </div>
+          </div>
+          <div class="question">
+            <div class="question-title"><span>05</span><div><h3>How do you feel about guests?</h3><p>Think about friends visiting your room.</p></div></div>
+            <div class="options">
+              <label><input type="radio" name="guests" value="rare" required /><span><b>Rarely</b><small>Prefer a private space</small></span></label>
+              <label><input type="radio" name="guests" value="sometimes" /><span><b>Sometimes</b><small>With a little notice</small></span></label>
+              <label><input type="radio" name="guests" value="often" /><span><b>Often</b><small>Love having people over</small></span></label>
+            </div>
+          </div>
+          <div class="question">
+            <div class="question-title"><span>06</span><div><h3>What's your noise preference?</h3><p>Especially while studying or resting.</p></div></div>
+            <div class="options">
+              <label><input type="radio" name="noise" value="quiet" required /><span><b>Quiet</b><small>Low noise most of the time</small></span></label>
+              <label><input type="radio" name="noise" value="moderate" /><span><b>Moderate</b><small>Some background sound is fine</small></span></label>
+              <label><input type="radio" name="noise" value="lively" /><span><b>Lively</b><small>I don't mind a busy room</small></span></label>
+            </div>
+          </div>
+          <button class="primary-btn submit-btn" type="submit">Calculate my matches <span>→</span></button>
+          <p class="privacy-note">Demo only: your answers stay in this browser and are not sent to a server.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="results-section hidden" id="results">
+      <div class="results-heading"><div><p class="eyebrow">YOUR ROOMMATE SHORTLIST</p><h2 id="welcome-title">Your matches are here.</h2><p>Here are the closest sample profiles based on your answers.</p></div><button id="retake" class="secondary-btn">Retake quiz ↻</button></div>
+      <div class="results-grid">
+        <div class="matches-panel"><div class="panel-head"><h3>Top matches</h3><span class="sample-tag">SAMPLE PROFILES</span></div><div id="match-list"></div></div>
+        <div class="comparison-panel"><div class="panel-head"><h3>Compatibility details</h3></div><div id="comparison-content" class="comparison-content"><p>Select a match to see a detailed comparison.</p></div></div>
+      </div>
+      <p class="disclaimer">Compatibility scores are estimates based on the preferences selected in this demo. They are not guarantees of a successful roommate relationship.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">R</span> RoomieMatch</a><span>Made for better shared spaces. ✦</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
